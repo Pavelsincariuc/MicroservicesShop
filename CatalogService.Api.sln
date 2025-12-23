@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationService.Api", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineShop.Tests", "OnlineShop.Tests\OnlineShop.Tests.csproj", "{162A24B0-CF8F-470C-8C4E-00AA50EB498E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatalogService", "CatalogService\CatalogService.csproj", "{F7B456A2-9895-4329-8999-13DE09C73A49}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -51,6 +53,10 @@ Global
 		{162A24B0-CF8F-470C-8C4E-00AA50EB498E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{162A24B0-CF8F-470C-8C4E-00AA50EB498E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{162A24B0-CF8F-470C-8C4E-00AA50EB498E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7B456A2-9895-4329-8999-13DE09C73A49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7B456A2-9895-4329-8999-13DE09C73A49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7B456A2-9895-4329-8999-13DE09C73A49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7B456A2-9895-4329-8999-13DE09C73A49}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
